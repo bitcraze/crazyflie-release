@@ -54,6 +54,13 @@
             "type": "fw",
             "release": "{{ color-led-firmware-version }}",
             "repository": "color-led-deck-firmware"
+        },
+        "wifi-camera-deck.bin": {
+            "platform": "deck",
+            "target": "bcCam:qcc",
+            "type": "fw",
+            "release": "{{ wifi-camera-deck-firmware-version }}",
+            "repository": "wifi-camera-deck-firmware"
         }
     }
 }
